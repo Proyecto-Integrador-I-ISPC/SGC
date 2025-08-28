@@ -1,5 +1,7 @@
 # AMMAIA
 
+<img width="full" height="auto" alt="Gemini_Generated_Image_iarhd8iarhd8iarh" src="https://github.com/user-attachments/assets/c4960f5c-69af-49fd-985e-5ad2266c741d" />
+
 ## Descripción
 
 AMMAIA es un proyecto desarrollado por un grupo de 6 profesionales apasionados por la tecnología. Somos una **consultora IT** especializada en:
